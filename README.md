@@ -43,7 +43,9 @@ El margen porcentual divide el margen total por los ingresos totales. La diferen
 | [Esquema SQL](sql/02_esquema_modelo.sql) | Estructura de las cinco tablas originales con sus claves. Se puede ejecutar en una base vacía dedicada al portfolio o leer como referencia. |
 | [Medidas DAX](powerbi/Medidas_DAX.md) | Fórmulas del modelo original y reglas de interpretación. |
 
-Descargá `Panaderia_BI_Cliente.pbix` desde GitHub y abrilo en Power BI Desktop. En **Resumen mensual** podés filtrar los ingresos, el costo modelado y el margen por mes y producto. En **Conciliación mensual** podés filtrar por mes y recurso para comparar el gasto de referencia con la asignación del piloto.
+[Descargar el dashboard (.pbix)](https://github.com/Albornoz-Agustin/proyecto_panaderia/raw/refs/heads/main/powerbi/Panaderia_BI_Cliente.pbix)
+
+Abrí el archivo descargado en Power BI Desktop. En **Resumen mensual** podés filtrar los ingresos, el costo modelado y el margen por mes y producto. En **Conciliación mensual** podés filtrar por mes y recurso para comparar el gasto de referencia con la asignación del piloto.
 
 Para comprobar los resultados públicos, abrí `01_resultados_publicos.sql` en SQL Server Management Studio y ejecutalo completo. La primera consulta muestra 12 meses. La segunda devuelve los totales del caso. El script usa una tabla de variable que existe durante la ejecución.
 
